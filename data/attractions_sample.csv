@@ -1,0 +1,6 @@
+attraction_id,name,category,lat,lon,rating,visit_time_mins,description
+1,Louvre Museum,museum,48.8606,2.3376,9.6,120,World's largest art museum
+2,Eiffel Tower,landmark,48.8584,2.2945,9.0,90,Iconic Paris tower
+3,Notre-Dame Cathedral,temple,48.8529,2.35,8.7,60,Historic cathedral
+4,Baga Beach,beach,15.5526,73.7502,8.5,180,Popular beach in Goa
+5,Taj Mahal,landmark,27.1751,78.0421,9.8,150,Marble mausoleum in Agra

@@ -1,0 +1,6 @@
+hotel_id,hotel_name,city,price_per_night,star_rating,review_score,lat,lon
+1,The Central Inn,Paris,120,3,8.2,48.8566,2.3522
+2,Le Luxe Paris,Paris,350,5,9.1,48.8606,2.3376
+3,Budget Stay,Paris,60,2,7.0,48.853,2.3499
+4,Seaside Hotel,Goa,80,3,8.0,15.4909,73.8278
+5,Heritage Hotel,Agra,40,3,8.5,27.1767,78.0081
